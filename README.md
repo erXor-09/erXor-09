@@ -4,7 +4,7 @@
 
 Email Me *erxor00009@gmail.com* For Collaboration/Project or Anything Else.
 
--  **I’m currently working on:** AI based personalized learning platform
+-  **I’m currently working on:** New Ideas
 -  **Ask me about:** Collaboration, Tech Support
 -  **Pronouns:** Mandi
 -  **Fun fact:** I Love Tech and Tech Love Me
